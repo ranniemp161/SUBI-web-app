@@ -11,7 +11,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@clerk/nextjs": "^7.10.10",
+    "@clerk/nextjs": "^7.11.0",
     "@repo/billing": "*",
     "@repo/db": "*",
     "@repo/server-shared": "*",
@@ -19,11 +19,11 @@
     "@sentry/nextjs": "^10.78.0",
     "@stripe/react-stripe-js": "^6.12.0",
     "@stripe/stripe-js": "^9.14.0",
-    "@upstash/ratelimit": "^2.2.3",
+    "@upstash/ratelimit": "^2.2.4",
     "@upstash/redis": "^1.41.0",
     "drizzle-orm": "^0.45.4",
-    "lucide-react": "^1.82.0",
-    "next": "16.4.6",
+    "lucide-react": "^1.87.0",
+    "next": "16.5.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "stripe": "^22.6.2",
